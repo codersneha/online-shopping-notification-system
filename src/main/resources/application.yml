@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Online_Shopping_Notification_System
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: snehamitra25112006@gmail.com
+    password: debsqvmusyahdjcu
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
